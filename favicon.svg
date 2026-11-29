@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <title>NEXT IO — Favicon</title>
+  <desc>Versión simplificada del emblema para tamaños mínimos (16-48 px): sin banda curva ni anillo central fino. Mismo degradado teal oficial.</desc>
+  <defs>
+    <linearGradient id="teal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#055E76"/>
+      <stop offset="0.45" stop-color="#068283"/>
+      <stop offset="1" stop-color="#029382"/>
+    </linearGradient>
+  </defs>
+  <circle cx="250" cy="250" r="222" fill="url(#teal)"/>
+  <circle cx="250" cy="250" r="178" fill="none" stroke="#FFFFFF" stroke-width="52"/>
+  <circle cx="250" cy="250" r="96" fill="#029382"/>
+  <circle cx="250" cy="250" r="96" fill="none" stroke="#FFFFFF" stroke-width="34"/>
+</svg>
