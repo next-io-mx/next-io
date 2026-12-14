@@ -1,0 +1,5 @@
+# NEXT IO · se sube a la raíz del repo next-io-mx/next-io cuando Paul diga que empieza la labor.
+User-agent: *
+Allow: /
+
+Sitemap: https://next-io-mx.github.io/next-io/sitemap.xml
